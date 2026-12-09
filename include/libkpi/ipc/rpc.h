@@ -89,9 +89,9 @@ namespace MaxOS::KPI::ipc {
 	} arg_entry_t;
 
 
-	constexpr size_t MAX_ARGS = 16; 	///< The maximum number of arguments that can be passed to an RPC function
+	constexpr size_t MAX_ARGS = 64; 	///< The maximum number of arguments that can be passed to an RPC function
 	constexpr size_t MAX_PAYLOAD_SIZE = 2048; ///< The maximum size of the payload for RPC arguments
-	constexpr size_t MAX_SERIALIZED_SIZE = MAX_ARGS * sizeof(arg_entry_t) + MAX_PAYLOAD_SIZE; ///< The maximum size of the serialized ArgList
+	constexpr size_t MAX_SERIALIZED_SIZE = sizeof(size_t) + MAX_ARGS * sizeof(arg_entry_t) + MAX_PAYLOAD_SIZE; ///< The maximum size of the serialized ArgList
 
 	/**
 	 * @class ArgList
