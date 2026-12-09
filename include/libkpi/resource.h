@@ -25,6 +25,7 @@ namespace MaxOS::KPI {
         PROCESS,
         THREAD,
         INTERRUPT,
+        NET_SOCKET,
 
         _END,
     };
