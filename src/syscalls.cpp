@@ -138,6 +138,10 @@ namespace MaxOS::KPI{
 		make_syscall(SyscallType::FREE_MEMORY, (uint64_t)address, 0, 0, 0, 0, 0);
 	}
 
+    void* allocate_dma(size_t size, uint64_t* physical_address){
+	    return make_syscall(SyscallType::ALLOCATE_DMA, size, (uint64_t)physical_address, 0, 0, 0, 0);
+	}
+
 	/**
 	 * @brief Create a resource
 	 *
