@@ -22,6 +22,8 @@ namespace MaxOS::KPI{
 
 		ALLOCATE_MEMORY,
 		FREE_MEMORY,
+	    ALLOCATE_DMA,
+	    FREE_DMA,
 
 		RESOURCE_CREATE,
 		RESOURCE_OPEN,
@@ -38,6 +40,7 @@ namespace MaxOS::KPI{
 
 	void* allocate_memory(size_t size);
 	void free_memory(void* address);
+    void* allocate_dma(size_t size, uint64_t* physical_address);
 
 	bool resource_create(ResourceType type, const char* name, size_t flags, uintptr_t data);
 	uint64_t resource_open(ResourceType type, const char* name, size_t flags);
