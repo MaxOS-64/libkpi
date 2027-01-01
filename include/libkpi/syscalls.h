@@ -32,6 +32,8 @@ namespace MaxOS::KPI{
 		RESOURCE_READ,
 
 		RESOURCE_REGISTRY_CREATE,
+
+	    UPTIME_MS,
 	};
 
 	void* make_syscall(SyscallType type, uint64_t arg0, uint64_t arg1, uint64_t arg2, uint64_t arg3, uint64_t arg4, uint64_t arg5);
@@ -49,6 +51,8 @@ namespace MaxOS::KPI{
 	size_t resource_read(uint64_t handle, void* buffer, size_t size, size_t flags);
 
 	bool resource_registry_create(char* name, size_t resource_id);
+
+    uint64_t uptime_ms();
 }
 
 #endif //MAXOS_KPI_SYSCALLS_H

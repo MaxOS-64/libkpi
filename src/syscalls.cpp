@@ -216,4 +216,10 @@ namespace MaxOS::KPI{
 		return (bool)make_syscall(SyscallType::RESOURCE_REGISTRY_CREATE, name, resource_id,0,0,0,0);
 
 	}
+
+    uint64_t uptime_ms() {
+
+	    return (uint64_t)make_syscall(SyscallType::UPTIME_MS, 0, 0, 0, 0, 0, 0);
+
+    }
 }
